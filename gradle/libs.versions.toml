@@ -1,5 +1,5 @@
 [versions]
-jacoco = "0.8.14"
+jacoco = "0.8.15"
 
 [libraries]
 jacoco-cli = { group = "org.jacoco", name = "org.jacoco.cli", version.ref = "jacoco" }
